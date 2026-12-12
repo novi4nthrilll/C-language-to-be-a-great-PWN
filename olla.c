@@ -1,6 +1,6 @@
 #include <stdio.h>
 
 int main(){
-    printf("ollaaa aku nak belajar pwn lah bang!!!");
-    return 0;s
+    printf("ollaaa aku nak belajar pwn lah bang!!!\n");
+    return 0;
 }
