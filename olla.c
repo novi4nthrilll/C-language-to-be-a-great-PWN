@@ -2,13 +2,13 @@
 #include <string.h>
 
 void win(void) {
-    printf("Lu menang! Flag: CTF{flagflag}}\n");
+    printf("Lu menang! Flag: CTF{contoh_flag}\n");
 }
 
 void vuln(void) {
     char buf[32];
     printf("Masukkan nama: ");
-    gets(buf);              
+    scanf("%s", buf);        
     printf("Halo, %s\n", buf);
 }
 
